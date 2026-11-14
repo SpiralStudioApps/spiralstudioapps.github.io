@@ -22,7 +22,7 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Stillness: Phone & App Blocker",
+  "name": "Stillness: Phone & App Lock",
   "operatingSystem": "Android 8.0+",
   "applicationCategory": "LifestyleApplication",
   "description": "A calm phone lock and app blocker for Android: Full Lock, Selective Lock and Daily Limits behind an ambient lock screen. No ads, no account, no tracking.",
@@ -292,6 +292,10 @@ details summary::-webkit-details-marker{display:none}
 details summary::after{content:"";width:12px;height:12px;flex:0 0 auto;border-right:1px solid var(--muted);border-bottom:1px solid var(--muted);transform:rotate(45deg) translateY(-4px);transition:transform .4s var(--ease)}
 details[open] summary::after{transform:rotate(225deg)}
 details p{color:rgba(233,240,242,.68);margin-top:14px;max-width:44em}
+.glinks{margin-top:56px;display:grid;gap:14px}
+.glinks .eyebrow{margin-bottom:6px}
+.glinks a{color:rgba(233,240,242,.78);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:14px;transition:color .3s}
+.glinks a:hover,.glinks a:focus-visible{color:var(--accent-light)}
 .final{position:relative;height:92svh;min-height:580px;overflow:hidden;display:grid;place-items:center;text-align:center}
 .final canvas{position:absolute;inset:0;width:100%;height:100%}
 .final .inner{position:relative;z-index:2;padding:0 20px}
@@ -583,10 +587,19 @@ try {
     <div class="eyebrow rv">Questions</div>
     <h2 class="big rv d1" style="margin:20px 0 30px">Good to know.</h2>
     <details><summary>Can people still call me during a lock?</summary><p>Yes. Incoming calls and emergency calls get through in every mode, and alarms still ring. You can also save emergency contacts to call from the lock screen.</p></details>
+    <details><summary>What if I really need my phone during a lock?</summary><p>You can always call emergency services and your saved emergency contacts from the lock screen, and incoming calls and alarms still reach you. What you can't do is end a Full Lock early. That is the point: the decision stays made. If that sounds like a lot, start with ten minutes, or use Selective Lock, which rests only the apps you choose and leaves the rest of the phone working.</p></details>
     <details><summary>What happens if I restart my phone?</summary><p>The session comes back after the restart and carries on until its end time. Daily Limits are counted by Android itself, so a restart doesn't reset them either.</p></details>
     <details><summary>Which phones does it work on?</summary><p>Any phone on Android 8.0 or newer. Some brands (Xiaomi, Huawei, OnePlus and others) aggressively close background apps. If a lock ever slips, allowing Stillness to run in the background in your battery settings usually fixes it. Tell us your phone model and we'll look into it.</p></details>
     <details><summary>Why does it ask for Accessibility and Device Admin?</summary><p>Accessibility lets Stillness see which app is in the foreground so it can keep a blocked app closed. It reads only the app's name, never your screen or what you type. Device Admin is what lets Full Lock actually lock the phone. Nothing is collected or sent anywhere.</p></details>
     <details><summary>Is it really free?</summary><p>Yes. Both lock modes, a schedule, a season, a daily limit and the Ocean theme are free forever, with no ads. Premium removes the limits and unlocks every theme.</p></details>
+    <nav class="glinks rv" aria-label="Guides">
+      <div class="eyebrow">Guides</div>
+      <a href="guides/lock-android-phone-for-a-set-time/">How to lock your Android phone for a set time</a>
+      <a href="guides/block-distracting-apps-android/">How to block distracting apps on Android: 4 ways compared</a>
+      <a href="guides/app-time-limits-android/">How to set app time limits that survive a restart</a>
+      <a href="guides/block-apps-on-a-schedule-android/">How to block apps on a schedule</a>
+      <a href="guides/stop-doomscrolling-at-night-android/">How to stop doomscrolling at night</a>
+    </nav>
   </div>
 </section>
 
